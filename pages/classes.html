@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos Cours - FITNOVA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-brand"><a href="../index.html" style="color: inherit;">FIT<span>NOVA</span></a></div>
+    <ul class="navbar-menu">
+      <li><a href="../index.html" class="navbar-link">Accueil</a></li>
+      <li><a href="about.html" class="navbar-link">À Propos</a></li>
+      <li><a href="#classes" class="navbar-link">Cours</a></li>
+      <li><a href="trainers.html" class="navbar-link">Coachs</a></li>
+      <li><a href="pricing.html" class="navbar-link">Tarifs</a></li>
+      <li><a href="planning.html" class="navbar-link">Planning</a></li>
+      <li><a href="contact.html" class="navbar-link">Contact</a></li>
+      <li><a href="login.html" class="btn btn-primary btn-sm">Login</a></li>
+    </ul>
+    <button class="navbar-toggle"><span></span><span></span><span></span></button>
+  </nav>
+
+  <section class="hero" id="classes" style="margin-top: -80px;">
+    <div class="hero-fallback"></div>
+    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=80" alt="Cours" class="hero-background">
+    <div class="hero-content">
+      <h1 class="hero-title">Nos Cours</h1>
+      <p class="hero-subtitle">Trouvez Le Cours Parfait Pour Vous</p>
+    </div>
+  </section>
+
+  <section class="py-2xl">
+    <div class="container">
+      <div class="text-center mb-lg">
+        <h2>Filtrez Par Catégorie</h2>
+      </div>
+      <div style="display: flex; justify-content: center; gap: var(--spacing-md); flex-wrap: wrap; margin-bottom: var(--spacing-2xl);">
+        <button class="btn btn-primary filter-btn" data-filter="*">Tous</button>
+        <button class="btn btn-secondary filter-btn" data-filter="cardio">Cardio</button>
+        <button class="btn btn-secondary filter-btn" data-filter="force">Force</button>
+        <button class="btn btn-secondary filter-btn" data-filter="flexibility">Flexibilité</button>
+        <button class="btn btn-secondary filter-btn" data-filter="mixte">Mixte</button>
+      </div>
+
+      <div class="grid grid-3 classes-grid">
+        <div class="card class-card" data-category="cardio">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1517836327463-d25ddf470146?w=400&q=80" alt="HIIT Training">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">HIIT Training</h3>
+            <p class="text-red">Cardio Intensif</p>
+            <p class="card-text">Intervalles explosifs pour une combustion maximale de calories.</p>
+            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--gray-medium); margin-top: var(--spacing-md);">
+              <span><i class="fas fa-clock"></i> 45 min</span>
+              <span><i class="fas fa-fire"></i> 600 cal</span>
+              <span><i class="fas fa-star"></i> Intensif</span>
+            </div>
+            <a href="planning.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; margin-top: var(--spacing-md);">Réserver</a>
+          </div>
+        </div>
+
+        <div class="card class-card" data-category="flexibility">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400&q=80" alt="Yoga Flow">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Yoga Flow</h3>
+            <p class="text-red">Flexibilité & Sérénité</p>
+            <p class="card-text">Harmoniser corps et esprit avec des mouvements fluides.</p>
+            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--gray-medium); margin-top: var(--spacing-md);">
+              <span><i class="fas fa-clock"></i> 60 min</span>
+              <span><i class="fas fa-leaf"></i> 250 cal</span>
+              <span><i class="fas fa-star"></i> Débutant</span>
+            </div>
+            <a href="planning.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; margin-top: var(--spacing-md);">Réserver</a>
+          </div>
+        </div>
+
+        <div class="card class-card" data-category="cardio">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1534367519231-b6b99b66982b?w=400&q=80" alt="Cardio Blast">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Cardio Blast</h3>
+            <p class="text-red">Cardio Intensif</p>
+            <p class="card-text">Renforcer votre endurance avec des exercices explosifs.</p>
+            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--gray-medium); margin-top: var(--spacing-md);">
+              <span><i class="fas fa-clock"></i> 50 min</span>
+              <span><i class="fas fa-heart"></i> 550 cal</span>
+              <span><i class="fas fa-star"></i> Avancé</span>
+            </div>
+            <a href="planning.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; margin-top: var(--spacing-md);">Réserver</a>
+          </div>
+        </div>
+
+        <div class="card class-card" data-category="force">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&q=80" alt="Musculation">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Musculation Élite</h3>
+            <p class="text-red">Force & Puissance</p>
+            <p class="card-text">Développer votre force musculaire avec des techniques avancées.</p>
+            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--gray-medium); margin-top: var(--spacing-md);">
+              <span><i class="fas fa-clock"></i> 60 min</span>
+              <span><i class="fas fa-dumbbell"></i> 500 cal</span>
+              <span><i class="fas fa-star"></i> Expert</span>
+            </div>
+            <a href="planning.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; margin-top: var(--spacing-md);">Réserver</a>
+          </div>
+        </div>
+
+        <div class="card class-card" data-category="flexibility">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&q=80" alt="Pilates">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Pilates Renforcement</h3>
+            <p class="text-red">Tonification Douce</p>
+            <p class="card-text">Tonifier complètement avec une approche contrôlée.</p>
+            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--gray-medium); margin-top: var(--spacing-md);">
+              <span><i class="fas fa-clock"></i> 45 min</span>
+              <span><i class="fas fa-leaf"></i> 350 cal</span>
+              <span><i class="fas fa-star"></i> Débutant</span>
+            </div>
+            <a href="planning.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; margin-top: var(--spacing-md);">Réserver</a>
+          </div>
+        </div>
+
+        <div class="card class-card" data-category="mixte">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1549576528-b91f2e27da6b?w=400&q=80" alt="Boxing">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Boxing Élite</h3>
+            <p class="text-red">Combat Complet</p>
+            <p class="card-text">Technique de combat pour force maximale et confiance.</p>
+            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--gray-medium); margin-top: var(--spacing-md);">
+              <span><i class="fas fa-clock"></i> 60 min</span>
+              <span><i class="fas fa-fist-raised"></i> 700 cal</span>
+              <span><i class="fas fa-star"></i> Avancé</span>
+            </div>
+            <a href="planning.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; margin-top: var(--spacing-md);">Réserver</a>
+          </div>
+        </div>
+
+        <div class="card class-card" data-category="mixte">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1518611505868-d7b87ef5971c?w=400&q=80" alt="CrossTraining">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">CrossTraining</h3>
+            <p class="text-red">Mixte Explosif</p>
+            <p class="card-text">Combinaison explosive de musculation et cardio.</p>
+            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--gray-medium); margin-top: var(--spacing-md);">
+              <span><i class="fas fa-clock"></i> 55 min</span>
+              <span><i class="fas fa-thunder"></i> 650 cal</span>
+              <span><i class="fas fa-star"></i> Expert</span>
+            </div>
+            <a href="planning.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; margin-top: var(--spacing-md);">Réserver</a>
+          </div>
+        </div>
+
+        <div class="card class-card" data-category="force">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="TRX">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">TRX Suspension</h3>
+            <p class="text-red">Entraînement Fonctionnel</p>
+            <p class="card-text">Utiliser le poids du corps pour renforcer globalement.</p>
+            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--gray-medium); margin-top: var(--spacing-md);">
+              <span><i class="fas fa-clock"></i> 50 min</span>
+              <span><i class="fas fa-dumbbell"></i> 480 cal</span>
+              <span><i class="fas fa-star"></i> Intermédiaire</span>
+            </div>
+            <a href="planning.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; margin-top: var(--spacing-md);">Réserver</a>
+          </div>
+        </div>
+
+        <div class="card class-card" data-category="cardio">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=400&q=80" alt="Spinning">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Spinning Énergique</h3>
+            <p class="text-red">Cardio Musical</p>
+            <p class="card-text">Entraînement à faible impact sur musique motivante.</p>
+            <div style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--gray-medium); margin-top: var(--spacing-md);">
+              <span><i class="fas fa-clock"></i> 45 min</span>
+              <span><i class="fas fa-heart"></i> 520 cal</span>
+              <span><i class="fas fa-star"></i> Tous niveaux</span>
+            </div>
+            <a href="planning.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center; margin-top: var(--spacing-md);">Réserver</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta bg-black text-white py-2xl text-center">
+    <div class="container">
+      <h2 style="color: white;">Prêt à Rejoindre Un Cours?</h2>
+      <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: var(--spacing-lg);">Découvrez notre planning complet et réservez votre session</p>
+      <a href="planning.html" class="btn btn-primary btn-lg">Voir Le Planning</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>À Propos</h4>
+          <p>FITNOVA - Push Beyond Limits.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html" class="footer-link">Accueil</a></li>
+            <li><a href="about.html" class="footer-link">À Propos</a></li>
+            <li><a href="pricing.html" class="footer-link">Tarifs</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p style="color: rgba(255, 255, 255, 0.7);">📍 123 Avenue Fitness, Paris 75000<br>📞 +33 1 23 45 67 89<br>📧 contact@fitnova.fr</p>
+        </div>
+        <div class="footer-section">
+          <h4>Newsletter</h4>
+          <form style="display: flex; gap: var(--spacing-sm);">
+            <input type="email" placeholder="Email" style="flex: 1; padding: 0.75rem; border: none; background: rgba(255, 255, 255, 0.1); color: white; border-radius: 4px;">
+            <button type="submit" class="btn btn-primary btn-sm">S'abonner</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 FITNOVA. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.9/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script>
+    // Filter functionality
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const filter = this.getAttribute('data-filter');
+        
+        // Update active button
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('btn-primary'));
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.add('btn-secondary'));
+        this.classList.remove('btn-secondary');
+        this.classList.add('btn-primary');
+        
+        // Filter cards
+        document.querySelectorAll('.class-card').forEach(card => {
+          if (filter === '*' || card.getAttribute('data-category') === filter) {
+            gsap.to(card, { duration: 0.3, opacity: 1, pointerEvents: 'auto' });
+            card.style.display = 'block';
+          } else {
+            gsap.to(card, { duration: 0.3, opacity: 0.3, pointerEvents: 'none' });
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
